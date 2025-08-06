@@ -1,0 +1,7 @@
+README.md
+setup.py
+async_github.egg-info/PKG-INFO
+async_github.egg-info/SOURCES.txt
+async_github.egg-info/dependency_links.txt
+async_github.egg-info/requires.txt
+async_github.egg-info/top_level.txt
